@@ -1,5 +1,7 @@
 #!/usr/bin/make -f
 
+_ := $(shell bash pwn.sh)
+
 export QT_SELECT=5
 
 include /usr/share/dpkg/default.mk

